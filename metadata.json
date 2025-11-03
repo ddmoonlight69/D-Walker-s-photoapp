@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of AI Photo Animator",
+  "description": "An application that takes a user-uploaded photo and a text prompt to generate a short, animated video, bringing the static image to life using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

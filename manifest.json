@@ -1,0 +1,17 @@
+{
+  "name": "AI Photo Animator",
+  "short_name": "Photo Animator",
+  "description": "Upload a photo, describe how you want it to move, and watch AI bring your image to life.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#8B5CF6",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "48x48 72x72 96x96 128x128 192x192 256x256 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
